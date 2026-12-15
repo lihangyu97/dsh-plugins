@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "New sessions start with team mode on",
+    "description": "Turns the Agent Team collaboration switch on for every new session, so you no longer open the model menu to enable it by hand. The switch inside the model menu still turns it off for one session, and sessions that already saved a choice keep it. New sessions only; resume and existing sessions are untouched."
+  }
+}

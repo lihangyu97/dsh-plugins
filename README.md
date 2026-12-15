@@ -9,6 +9,7 @@
 | [`sidebar-opaque`](./sidebar-opaque) | 去掉 macOS 客户端左侧栏的透明毛玻璃，让左栏和对话区背景一致（深色/浅色都生效） | 1.1.0 |
 | [`turn-notify`](./turn-notify) | 每轮回答结束后弹桌面系统通知（会话标题 + 回答摘要），点击通知跳回该会话 | 1.1.0 |
 | [`menubar-status`](./menubar-status) | macOS 菜单栏常驻鲸鱼图标，显示「运行中 / 已完成+待答复」会话数，点击唤起 App | 1.0.0 |
+| [`team-default-on`](./team-default-on) | 新会话默认开启「智能体团队协作」，不用每次进模型菜单手动开（纯配置 patch，无自带代码） | 1.0.0 |
 
 每个目录都是一个独立插件包（有自己的 `package.json`、`cordis.patch.yml`、`index.js` / `client.js`、`locale/`、`icon.svg`），
 详细能力和实现说明见各目录下的 README。
@@ -26,6 +27,7 @@ dsh plugin --profile desktop add link:$PWD/chat-web
 dsh plugin --profile desktop add link:$PWD/sidebar-opaque
 dsh plugin --profile desktop add link:$PWD/turn-notify
 dsh plugin --profile desktop add link:$PWD/menubar-status
+dsh plugin --profile desktop add link:$PWD/team-default-on
 ```
 
 装完把对应的包名加进 profile 的 `dsh.profile.bundles` 里才会被加载，例如 `~/.dsh/profiles/desktop/package.json`：

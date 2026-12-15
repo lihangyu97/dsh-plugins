@@ -1,0 +1,12 @@
+# 新会话默认开启「智能体团队协作」。
+#
+# @deepseek-ai/dsh-agent-team 本身有 defaultEnabled 配置项（默认 false），但设置界面
+# 只暴露每个会话的开关，没有全局默认入口；这里按 id 覆盖 dsh-base 里的那一行把它打开。
+#
+# 按 id 覆盖会把整份 config 替换掉（不是深合并），所以 maxTasks 必须原样带上，
+# 否则会退回包内默认值/丢配置。
+- id: agent-team
+  name: '@deepseek-ai/dsh-agent-team'
+  config:
+    maxTasks: 256
+    defaultEnabled: true
